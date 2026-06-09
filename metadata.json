@@ -1,0 +1,6 @@
+{
+  "name": "Aethera Cosmos Canvas",
+  "description": "An interactive, fully animated physics simulation laboratory fueled by generative AI and immersive ambient audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
